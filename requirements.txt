@@ -1,0 +1,13 @@
+# Python 3.11 / Windows x64
+streamlit>=1.51,<1.56
+PyMuPDF>=1.26.7,<1.28
+sentence-transformers>=5.1.2,<5.3
+transformers>=4.56,<5
+torch==2.7.1
+chromadb==1.5.9
+chroma-hnswlib==0.7.3
+langchain-text-splitters>=1.0,<1.2
+openai>=2.8,<3
+python-dotenv>=1.1,<2
+numpy>=1.26,<2.4
+pandas>=2.2,<3
